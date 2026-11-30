@@ -113,31 +113,30 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 
 ---
 
+
+---
+
 # GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arnab066&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-  <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=Arnab066&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/Arnab066">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arnab066&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  </a>
+  <a href="https://github.com/Arnab066">
+    <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=Arnab066&theme=tokyonight&hide_border=true" />
+  </a>
 </p>
 
 <p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnab066&theme=tokyonight&hide_border=true&layout=compact&langs_count=10&count_private=true" />
-</p>
-
----
-
-# GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Arnab066&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" />
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnab066&theme=tokyonight&hide_border=true&layout=donut&langs_count=8" />
 </p>
 
 ---
 
-# Contribution Highlights
+# GitHub Trophies
 
 <p align="center">
-  <img width="85%" src="https://github-contributor-stats.vercel.app/api?username=Arnab066&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" />
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Arnab066&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4" />
 </p>
 
 ---
@@ -145,8 +144,14 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 # Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arnab066&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arnab066&theme=tokyo-night&hide_border=true&area=true" />
 </p>
+
+---
+
+# Top Contributed Repositories
+
+![](https://github-contributor-stats.vercel.app/api?username=Arnab066&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
 ---
 
@@ -155,6 +160,5 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 </p>
 
 <p align="center">
-  <i>Building, learning, and improving with every commit.</i>
+  <i>Always learning. Always building.</i>
 </p>
-
