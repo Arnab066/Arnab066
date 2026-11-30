@@ -111,15 +111,24 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 ---
 
 
----
 
-## GitHub Achievements
+# GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Arnab066&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub Trophies" />
+  <a href="https://github.com/Arnab066">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arnab066&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  </a>
+  <a href="https://github.com/Arnab066">
+    <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=Arnab066&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnab066&theme=tokyonight&hide_border=true&layout=donut&langs_count=8" />
 </p>
 
 ---
+
 
 ## Contribution Graph
 
