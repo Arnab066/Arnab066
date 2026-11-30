@@ -113,50 +113,26 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 
 ---
 
-
----
-
-# GitHub Analytics
+## GitHub Achievements
 
 <p align="center">
-  <a href="https://github.com/Arnab066">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arnab066&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  </a>
-  <a href="https://github.com/Arnab066">
-    <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=Arnab066&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
-<p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnab066&theme=tokyonight&hide_border=true&layout=donut&langs_count=8" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Arnab066&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub Trophies" />
 </p>
 
 ---
 
-# GitHub Trophies
+## Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Arnab066&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4" />
+  <img src="https://ghchart.rshah.org/7aa2f7/Arnab066" alt="Arnab's GitHub Contribution Graph" width="100%" />
 </p>
 
 ---
 
-# Contribution Activity
+## Profile Views
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arnab066&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
----
-
-# Top Contributed Repositories
-
-![](https://github-contributor-stats.vercel.app/api?username=Arnab066&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Arnab066&label=PROFILE%20VIEWS&color=7aa2f7&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=Arnab066&label=PROFILE%20VIEWS&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
