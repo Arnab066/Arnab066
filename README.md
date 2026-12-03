@@ -113,7 +113,7 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 
 <p align="center">
   <a href="https://github.com/Arnab066">
-    <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Arnab066&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Arnab's GitHub Stats" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Arnab066&theme=tokyonight" alt="Arnab's GitHub Stats" />
   </a>
   <a href="https://github.com/Arnab066">
     <img width="49%" src="https://streak-stats.demolab.com/?user=Arnab066&theme=tokyonight&hide_border=true" alt="Arnab's GitHub Streak" />
@@ -121,7 +121,7 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 </p>
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Arnab066&theme=tokyonight&hide_border=true&layout=donut&langs_count=8" alt="Top Languages" />
+  <img width="55%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Arnab066&theme=tokyonight" alt="Top Languages" />
 </p>
 ---
 
