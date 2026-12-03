@@ -112,13 +112,13 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 
 
 
-# GitHub Analytics
+## GitHub Analytics
 
 <p align="center">
   <a href="https://github.com/Arnab066">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arnab066&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Arnab066&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="100%" />
   </a>
-
+</p>
 
 
 ---
