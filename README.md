@@ -137,8 +137,6 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 <p align="center">
   <a href="https://portfolio-alpha-gray-29.vercel.app/">
     <img src="https://img.shields.io/badge/Visit_My_Portfolio-7aa2f7?style=for-the-badge&logo=vercel&logoColor=black" alt="Visit My Portfolio" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Arnab066&label=PROFILE+VIEWS&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
 </p>
 <p align="center">
   <i>Always learning. Always building.</i>
