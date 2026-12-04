@@ -125,13 +125,10 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 </p>
 ---
 
-
 ## Contribution Graph
 
 <p align="center">
-  <a href="https://github.com/Arnab066">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Arnab066&theme=tokyo-night&hide_border=true&area=true" alt="Arnab's GitHub Activity Graph" width="100%" />
-  </a>
+  <img src="https://ghchart.rshah.org/bb9af7/Arnab066" alt="Arnab's GitHub Contribution Graph" width="100%" />
 </p>
 ---
 
