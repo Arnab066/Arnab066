@@ -105,7 +105,7 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 
 **Live Demo:** [View Project](https://lingo-neon-three.vercel.app/)
 
-**Repository:** [GitHub Repository](YOUR_LINGO_REPOSITORY_LINK)
+**Repository:** [GitHub Repository](https://github.com/Arnab066/lingo)
 
 
 ---
