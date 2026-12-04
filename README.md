@@ -128,7 +128,7 @@ An interactive, gamified language-learning application with a hybrid Minecraft-i
 ## Contribution Graph
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/bb9af7/Arnab066" alt="Arnab's GitHub Contribution Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/Arnab066/Arnab066/output/github-contribution-grid-snake-dark.svg" alt="Arnab's Dark Blue Contribution Graph" width="100%" />
 </p>
 ---
 
