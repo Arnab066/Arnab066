@@ -7,7 +7,6 @@
 - Currently exploring **system design, scalable backend systems, and cloud technologies**.
 - Ask me about **Java, Python, REST APIs, backend development, and web technologies**.
 - Always curious about how things work behind the scenes and how to build them better.
-
 ---
 
 ## Socials
